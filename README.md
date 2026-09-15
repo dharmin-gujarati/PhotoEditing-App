@@ -1,3 +1,7 @@
+
+# all aplication preview (Line)
+https://drive.google.com/drive/u/0/folders/1Xb_xvGzgZF6vuxMhms4Ypp4D6hUqDO1o
+
 # 📸 Photo Editing App (iOS)
 
 A modern photo editing application built with **SwiftUI** that allows users to select photos from their gallery, crop images, add stickers, preview edits, and save the final image back to their photo library.
